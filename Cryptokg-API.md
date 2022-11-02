@@ -48,7 +48,7 @@ $payload = [
   'country_code' => 'CA',
   'token' => "abcoz5egy8kmjtrslb67a5",
   'offer' => "FB_DreamTeam_CA",
-  'comment' => "<ul><li>{$_SERVER['HTTP_HOST']}</li></ul>",
+  'comment' => $_SERVER['HTTP_HOST'],
 ];
 
 
