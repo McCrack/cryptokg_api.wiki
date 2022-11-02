@@ -35,7 +35,7 @@
 // $payload['country_code'] = "CA";
 // $payload['token'] = "abcoz5egy8kmjtrslb67a5";
 // $payload['offer'] = "FB_DreamTeam_CA";
-// $payload['comment'] = "<ul><li>{$_SERVER['HTTP_HOST']}</li></ul>";
+// $payload['comment'] = $_SERVER['HTTP_HOST'];
 
 /** Else */
 
